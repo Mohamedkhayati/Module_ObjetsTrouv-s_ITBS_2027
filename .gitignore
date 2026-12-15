@@ -1,0 +1,9 @@
+.vs/
+bin/
+obj/
+Windows-x64/
+*.user
+*.suo
+*.mdf
+*.ldf
+rapport-tests.txt

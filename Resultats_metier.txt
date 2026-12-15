@@ -1,0 +1,29 @@
+OK | Perdu sans photo, zone inconnue
+OK | Description vide
+OK | 1001 caractères
+OK | 1000 caractères
+OK | Date future
+OK | Catégorie désactivée
+OK | Coordonnées personnelles
+OK | Deux photos sur une perte
+OK | Sous-catégorie obligatoire
+OK | Zone obligatoire
+OK | Photo obligatoire
+OK | Question obligatoire
+OK | Trouvé ordinaire
+OK | Dépôt sensible et champs masqués
+OK | Quatre photos
+OK | Quatre questions
+OK | Trois photos et trois questions
+OK | Brouillon XML Perdu
+OK | Brouillon XML Trouve
+OK | Plus de 5 Mo
+OK | Fausse image
+OK | Import Jpeg avec compression, miniature et suppression EXIF
+OK | Suppression Jpeg
+OK | Import Png avec compression, miniature et suppression EXIF
+OK | Suppression Png
+OK | Import WebP avec compression, miniature et suppression EXIF
+OK | Suppression WebP
+OK | Conversion HEIC vers JPEG
+28 contrôles réussis.

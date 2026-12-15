@@ -1,0 +1,23 @@
+﻿ITBS    /    OBJETS TROUVÉS                                   SPRINT 1
+Windows x64   •   C# / WinForms   •   .NET 8   •   SQL Server LocalDB
+
+1. Extraire TOUT le ZIP dans un dossier court, par exemple C:\ITBS.
+2. Dans Visual Studio Installer > Modifier, vérifier les composants
+   Développement Desktop .NET, SDK .NET 8 et SQL Server Express LocalDB.
+3. Ouvrir ObjetsTrouves.sln, attendre la restauration NuGet, puis F5.
+   Pour lancer la version compilée, ouvrir Windows-x64\ObjetsTrouves.exe.
+   Elle nécessite le runtime .NET Desktop 8 x64 et LocalDB.
+4. Utiliser l’un des deux comptes de démonstration.
+
+   Étudiant          etudiant       Etudiant123!
+   Administrateur    admin          Admin123!
+
+5. Cliquer sur « Charger les 3 exemples » puis « Déclarer un objet ».
+   Pour administrer le catalogue, se déconnecter puis utiliser admin.
+
+La base ITBS_Sprint1_Net8 est créée automatiquement au premier lancement.
+Serveur à utiliser dans Visual Studio : (localdb)\MSSQLLocalDB
+Ne pas importer les anciens scripts ni déplacer l’exécutable tout seul.
+
+Tester_Windows.cmd vérifie l’application dans des bases temporaires.
+Voir README.md pour le détail des tests et les solutions de dépannage.
